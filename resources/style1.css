@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+.main-container {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2.5rem;
+}
+.container-1 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  align-items: center;
+  max-width: 50%;
+}
+.logo {
+  text-align: center;
+}
+.container-1 h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+.container-1 p {
+  color: #52525a;
+  text-align: center;
+  line-height: 1.5;
+}
+.box {
+  display: grid;
+
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  gap: 1.5rem;
+  grid-template-columns: repeat(12, 1fr);
+}
+.box-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 1.5rem;
+}
+.card-1 {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+.card-1 h3 {
+  line-height: 1.5;
+  font-size: 1.25rem;
+}
+.card-1 p {
+  color: #52525a;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.card-1 img {
+  max-width: 100%;
+  height: auto;
+}
+#ex p {
+  margin-bottom: 0;
+}
+#ex img {
+  margin-bottom: 1.5rem;
+}
+.box-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1.5rem;
+}
+#c1 {
+  grid-column: 1 / span 4;
+}
+#ex {
+  grid-column: 5 / span 4;
+}
+#tab-card {
+  grid-column: 9 / span 4;
+}
+#d1 {
+  grid-column: 1 / span 6;
+}
+#d2 {
+  grid-column: 7 / span 6;
+}
+.card-2 {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  border-radius: 1rem;
+  column-gap: 1rem;
+  align-items: center;
+}
+.head h3 {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.head p {
+  margin-top: 0.75rem;
+  line-height: 1.5;
+}
+.card-2 img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media only screen and (max-width: 768px) {
+  body {
+    height: 100%;
+  }
+  .main-container {
+  }
+  .container-1 {
+    max-width: 100%;
+  }
+  .container-1 h1 {
+    text-align: center;
+    max-width: 75%;
+  }
+  .container-1 p {
+    text-align: center;
+    max-width: 85%;
+  }
+  .box-1 {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 1.5rem;
+  }
+  #c1 {
+    grid-column: 1 / span 6;
+  }
+  #ex {
+    grid-column: 7 / span 6;
+  }
+  #tab-card {
+    grid-column: 1 / span 12;
+    display: grid;
+    grid-template-columns: 60% 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+  #tab-card h1 {
+    grid-area: 1/1 / span 1 / span 1;
+  }
+  #tab-card p {
+    grid-area: 2/1 / span 1 / span 1;
+  }
+  #tab-card img {
+    grid-area: 1/2 / span 2 / span 1;
+  }
+  #d1 {
+    grid-column: 1 / span 12;
+  }
+  #d2 {
+    grid-column: 1 / span 12;
+  }
+}
+
+@media only screen and (max-width: 430px) {
+  .main-container {
+    padding: 1rem;
+  }
+  .container-1 h1 {
+    max-width: 90%;
+  }
+  .container-1 p {
+    max-width: 100%;
+  }
+  .box{
+    justify-content: center;
+    justify-items: center;
+    width: 100%;
+  }
+  #c1 {
+    grid-column: 1 / span 12;
+  }
+  #ex {
+    grid-column: 1 / span 12;
+  }
+  #tab-card {
+    grid-column: 1 / span 12;
+  }
+  #d1 {
+    grid-column: 1 / span 12;
+  }
+  #d2 {
+    grid-column: 1 / span 12;
+  }
+}
